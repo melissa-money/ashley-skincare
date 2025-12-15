@@ -1,0 +1,13 @@
+{
+  "name": "ashley-skincare",
+  "version": "1.0.0",
+  "description": "Ashley Skin Esthetics - Holistic Esthetician & Acne Specialist",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["skincare", "esthetician", "acne-treatment"],
+  "author": "Melissa Gross",
+  "license": "MIT"
+}
